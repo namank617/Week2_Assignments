@@ -1,0 +1,238 @@
+/* --- ROOT VARIABLES FOR COOL AESTHETIC BLUE THEME --- */
+:root {
+    --bg-primary: #f4f7fc;
+    --sidebar-blue: #3b59e9;
+    --sidebar-active: #2f49cb;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    --card-bg: #ffffff;
+    --border-color: #e2e8f0;
+    --input-focus: #3b59e9;
+    --danger: #ef4444;
+    --font-main: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-main);
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-dark);
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+/* --- MAIN CONTAINER --- */
+.dashboard-container {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
+
+/* --- MAIN WORKSPACE --- */
+.main-content {
+    width: 100%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* --- SIDE-BY-SIDE GRID LAYOUT --- */
+.main-content {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* --- CARDS AESTHETICS --- */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    padding: 28px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+/* Form block layout reset to fit smoothly inside grid column */
+.dashboard-body {
+    padding: 0;
+    display: block;
+    width: 100%;
+}
+
+.card-header, .card-header-form {
+    margin-bottom: 20px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header h3, .card-header-form h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.subtitle {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 4px;
+}
+
+.sort-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.sort-wrapper select {
+    padding: 5px 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    outline: none;
+    background: #fff;
+}
+
+/* --- FORM AESTHETICS --- */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.form-group.full-width {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 14px;
+    color: var(--text-dark);
+    outline: none;
+    transition: all 0.2s ease;
+    background-color: #fff;
+}
+
+.form-group input:focus {
+    border-color: var(--input-focus);
+    box-shadow: 0 0 0 3px rgba(59, 89, 233, 0.1);
+}
+
+/* --- BUTTONS --- */
+.form-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--sidebar-blue);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: var(--sidebar-active);
+}
+
+.btn-secondary {
+    background-color: #cbd5e1;
+    color: var(--text-dark);
+}
+
+.btn-secondary:hover {
+    background-color: #94a3b8;
+}
+
+/* --- DATA TABLE DESIGN --- */
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 13px;
+}
+
+th {
+    background-color: #f8fafc;
+    color: var(--text-muted);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+tr:hover td {
+    background-color: #f8fafc;
+}
+
+td {
+    color: #334155;
+}
+
+.action-btn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 8px;
+    padding: 4px;
+    border-radius: 4px;
+}
+
+.action-btn.edit:hover { background-color: #e0e7ff; }
+.action-btn.delete:hover { background-color: #fee2e2; }
+
+/* Responsive break for small/laptop screens to stack vertically if space is low */
+@media (max-width: 1024px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+}
+

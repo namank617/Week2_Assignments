@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Employee Dashboard</title>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link href="style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="dashboard-container">
+            <main class="main-content">
+                <section class="card table-card">
+                    <div class="card-header">
+                        <h3>Employee Registry</h3>
+                        <div class="sort-wrapper">
+                            <label for="tableSort">Sort By:</label>
+                            <select id="tableSort">
+                                <option value="id">ID</option>
+                                <option value="name">Name</option>
+                                <option value="salary">Salary</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Department</th>
+                                    <th>Role</th>
+                                    <th>Salary</th>
+                                    <th>Join Date</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="employeeTableBody">
+                                </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <div class="dashboard-body">
+                    <section class="card form-card">
+                        <div class="card-header-form">
+                            <h3 id="formTitle">Add Employee Information</h3>
+                            <p class="subtitle">Details about corporate credentials and personal roles</p>
+                        </div>
+
+                        <form id="employeeForm">
+                            <input type="hidden" id="employeeId">
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Full Name*</label>
+                                    <input type="text" id="name" placeholder="e.g. John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="department">Department*</label>
+                                    <input type="text" id="department" placeholder="e.g. IT, Sales" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="role">Role / Designation*</label>
+                                    <input type="text" id="role" placeholder="e.g. Software Engineer" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="salary">Salary (USD/INR)*</label>
+                                    <input type="number" id="salary" placeholder="e.g. 60000" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="join_date">Join Date*</label>
+                                <input type="date" id="join_date" required>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" id="submitBtn" class="btn btn-primary">Save Information</button>
+                                <button type="button" id="cancelBtn" class="btn btn-secondary" style="display: none;">Cancel Edit</button>
+                            </div>
+                        </form>
+                    </section>
+                </div>
+            </main>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
+
