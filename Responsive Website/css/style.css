@@ -1,0 +1,379 @@
+/* RESET & GENERAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F1E4D3; /* Cream/Beige Background */
+    color: #3D251E; /* Dark Chocolate Text */
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #F1E4D3;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #C49A6C; /* Gold/Tan accent */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #3D251E;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #C49A6C;
+}
+
+.btn-nav {
+    background-color: #C49A6C;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-nav:hover {
+    background-color: #3D251E;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #3D251E;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('../assets/images/coffee.jpg') no-repeat center center/cover;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.hero-content {
+    max-width: 550px;
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.btn-primary {
+    background-color: #C49A6C;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #ffffff;
+    color: #3D251E;
+}
+
+/* WHY CHOOSE US SECTION */
+.features-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+/* Grid Layout for responsive cards */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.coffee-card {
+    background-color: #FFF9F2;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.coffee-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.card-img-wrapper {
+    width: 100%;
+    height: 180px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.coffee-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.coffee-card p {
+    font-size: 13px;
+    color: #665550;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    height: 60px; /* Fixed height consistency */
+}
+
+.btn-card {
+    background-color: #3D251E;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 15px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-card:hover {
+    background-color: #C49A6C;
+}
+
+/* PROMO BANNER SECTION */
+.promo-banner-v2 {
+    background-color: #3D251E; /* Dark Chocolate Brown */
+    color: #ffffff;
+    margin: 40px 14%;
+    border-radius: 14px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Purely dividing into two equal parts */
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Left side container with text */
+.promo-info-v2 {
+    padding: 45px 50px;
+}
+
+.promo-info-v2 h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.promo-info-v2 p {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* Buttons Container */
+.promo-buttons-v2 {
+    display: flex;
+    gap: 15px;
+}
+
+.promo-buttons-v2 a {
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 25px;
+    font-weight: 500;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn-banner-light {
+    background-color: #F1E4D3; /* Cream color button */
+    color: #3D251E;
+}
+
+.btn-banner-light:hover {
+    background-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.btn-banner-outline {
+    background-color: transparent;
+    border: 2px solid #F1E4D3;
+    color: #F1E4D3;
+}
+
+.btn-banner-outline:hover {
+    background-color: #F1E4D3;
+    color: #3D251E;
+    transform: translateY(-2px);
+}
+
+/* Right side container for Image */
+.promo-img-v2 {
+    height: 100%;
+    min-height: 330px; /* Consistently tall container */
+    width: 100%;
+}
+
+.promo-img-v2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Images expands flawlessly */
+    display: block;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 992px) {
+    .promo-banner-v2 {
+        grid-template-columns: 1fr; /* Mobile par stack ho jayega single column mein */
+        margin: 40px 5%;
+    }
+    
+    .promo-info-v2 {
+        padding: 40px 30px;
+        text-align: center;
+    }
+    
+    .promo-info-v2 h2 {
+        font-size: 32px;
+    }
+
+    .promo-buttons-v2 {
+        justify-content: center;
+    }
+
+    .promo-img-v2 {
+        height: 300px; /* Mobile par static height images ke liye */
+    }
+}
+
+/* FOOTER SECTION */
+.main-footer {
+    background-color: #2B1915;
+    color: #F1E4D3;
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+}
+
+.footer-social .fa-twitter {
+    margin-right: 8px;
+}
+
+.footer-social .fa-instagram {
+    margin-left: 20px; 
+    margin-right: 8px;
+}
+
+
+/* RESPONSIVE MEDIA QUERIES */
+@media (max-width: 992px) {
+    .promo-banner {
+        grid-template-columns: 1fr;
+    }
+    .promo-img {
+        display: none; /* Mobile pe center image hide kar rahe hain spacing ke liye */
+    }
+    .hero-content h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px 5%;
+    }
+    .menu-toggle {
+        display: block; /* Hamburger icon show hoga mobile par */
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background-color: #F1E4D3;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+    }
+    .nav-links.active {
+        display: flex; /* Click karne par toggle hoga */
+    }
+    .nav-links a {
+        margin: 10px 0;
+    }
+    .btn-nav {
+        display: none; /* Simple UI ke liye nav button mobile par hide */
+    }
+    .main-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+

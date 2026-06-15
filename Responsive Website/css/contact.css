@@ -1,0 +1,244 @@
+/* --- PREMIUM RESPONSIVE CONTACT US PAGE STYLES --- */
+body {
+    background-color: #F1E4D3; /* White space ko rangne ke liye */
+    margin: 0;
+    padding: 0;
+}
+
+/* Back Navigation Top wrapper block alignment */
+.top-back-bar {
+    padding: 30px 0 0 10%;
+    background-color: #F1E4D3;
+}
+
+.back-link {
+    color: #3D251E;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.3s ease;
+}
+
+.back-link i {
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.back-link:hover {
+    color: #C49A6C;
+}
+
+/* Master Grid Structure Layout */
+.contact-master-container {
+    background-color: #F1E4D3;
+    padding: 20px 10% 40px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr; /* Asymmetric distribution layout */
+    gap: 80px;
+    align-items: start;
+    height: auto;
+}
+
+/* Left Column Panel styling elements */
+.contact-info-panel {
+    padding-right: 20px;
+}
+
+.contact-info-panel .sub-tag {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    letter-spacing: 3px;
+    color: #C49A6C; /* Gold Accent tint indicator */
+    font-weight: 600;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.contact-info-panel h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 56px;
+    color: #3D251E;
+    margin: 0 0 20px 0;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.contact-info-panel .desc-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #554440;
+    margin-bottom: 40px;
+}
+
+/* Metadata lists rows */
+.info-meta-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.meta-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.meta-item i {
+    font-size: 20px;
+    color: #C49A6C; /* Iconic leather brand coloring map */
+    margin-top: 4px;
+    width: 24px;
+    text-align: center;
+}
+
+.meta-item p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    margin: 0;
+    color: #3D251E;
+    line-height: 1.5;
+}
+
+/* Right Panel: Content Box Form Wrapper styling */
+.contact-form-panel {
+    background-color: #3D251E; /* Content panel contrasts safely using core brand brown */
+    padding: 30px 40px;
+    border-radius: 24px;
+    margin-bottom: 0;
+    box-shadow: 0 15px 35px rgba(61, 37, 30, 0.15);
+}
+
+.contact-form-panel h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #F1E4D3;
+    margin: 0 0 5px 0;
+}
+
+.contact-form-panel .form-sub-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #C49A6C;
+    margin-bottom: 35px;
+}
+
+/* Dual Side input distribution rows wrapper */
+.form-row-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.input-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 14px;
+}
+
+.input-wrapper label {
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: #F1E4D3;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.input-wrapper input,
+.input-wrapper textarea {
+    background-color: rgba(241, 228, 211, 0.06); /* Ultra light premium glass field coating */
+    border: 1px solid rgba(241, 228, 211, 0.15);
+    border-radius: 8px;
+    padding: 10px 15px;
+    color: #F1E4D3;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-wrapper input:focus,
+.input-wrapper textarea:focus {
+    border-color: #C49A6C;
+    background-color: rgba(241, 228, 211, 0.1);
+}
+
+/* Micro Validation Error labels formatting */
+.error-msg {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #FF6B6B;
+    margin-top: 6px;
+    display: none;
+}
+
+.input-invalid {
+    border-color: #FF6B6B !important;
+}
+
+/* Action submission trigger button styling rules */
+.btn-submit-form {
+    background-color: #C49A6C;
+    color: #3D251E;
+    border: none;
+    padding: 15px 40px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+    width: auto;
+    display: inline-block;
+}
+
+.btn-submit-form:hover {
+    background-color: #F1E4D3;
+    transform: translateY(-2px);
+}
+
+/* Success notification message layout elements */
+.success-alert {
+    background-color: rgba(46, 204, 113, 0.15);
+    border: 1px solid #2ECC71;
+    color: #2ECC71;
+    padding: 15px;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 20px;
+    display: none;
+}
+
+/* TABLET AND MOBILE BREAKPOINT RENDERING */
+@media (max-width: 992px) {
+    .contact-master-container {
+        grid-template-columns: 1fr; /* Stacks split arrays vertically automatically */
+        gap: 50px;
+        padding: 30px 6% 60px 6%;
+    }
+    .contact-info-panel h2 {
+        font-size: 42px;
+    }
+    .contact-form-panel {
+        padding: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+    .form-row-split {
+        grid-template-columns: 1fr; /* Individual column compression specifically targeting handheld cell phones */
+        gap: 0;
+    }
+    .top-back-bar {
+        padding-left: 6%;
+    }
+}
+

@@ -1,0 +1,141 @@
+/* --- OUR SERVICES MENU GRID STYLES --- */
+
+/* Top bar jahan link rakha hai */
+.top-back-bar {
+    padding: 30px 0 0 12%; /* Isko menu grid ke alignment (12%) se match kiya hai */
+    background-color: #F1E4D3;
+}
+
+/* Link ka design aur fonts */
+.back-link {
+    color: #3D251E;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.3s ease;
+}
+
+/* Arrow icon ke beech ka gap */
+.back-link i {
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+/* Hover karne par halka gold/tan effect */
+.back-link:hover {
+    color: #C49A6C;
+}
+
+/* Page global uniformity base override */
+body {
+    background-color: #F1E4D3; /* Matching continuous uniform layout tone */
+    margin: 0;
+    padding: 0;
+}
+
+/* Page Top Title Section */
+.menu-page-header {
+    text-align: center;
+    padding: 60px 0 20px 0;
+    background-color: #F1E4D3;
+}
+
+.menu-page-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 54px;
+    color: #3D251E;
+    font-weight: 800;
+    margin: 0;
+}
+
+/* Master 3x3 Responsive Grid */
+.menu-grid-container {
+    background-color: #F1E4D3;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 Equal columns grid standard layout */
+    gap: 40px;
+    padding: 20px 12% 80px 12%; /* Elegant spacing alignment borders */
+}
+
+/* Individual Card Structural Framing */
+.menu-card {
+    background-color: #FFFDFB; /* Premium subtle card surface lighting */
+    border-radius: 20px; /* Rounded card bounds */
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(61, 37, 30, 0.05); /* Light premium shadow drop */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px); /* Soft float bounce interaction */
+    box-shadow: 0 12px 30px rgba(61, 37, 30, 0.1);
+}
+
+/* Inside Card Image Scaling Container */
+.menu-card-img {
+    width: 100%;
+    aspect-ratio: 1.1 / 1; /* Balanced wide square scaling */
+    border-radius: 16px; /* Smooth picture borders alignment */
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.menu-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Card Heading Label Typography */
+.menu-card h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    color: #3D251E;
+    font-weight: 600;
+    margin: 0 0 14px 0;
+}
+
+/* Custom Micro Pricing Pill Badge */
+.price-pill {
+    background-color: #ae8d6b; /* Subtle brown leather tone base */
+    color: #34291f; /* Gold text markup indicator font */
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px 20px;
+    border-radius: 15px;
+    display: inline-block;
+    letter-spacing: 0.5px;
+}
+
+/* MOBILE DEVTOOLS RESPONSIVE SCREEN BREAKPOINTS */
+@media (max-width: 992px) {
+    .menu-grid-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 Column wrap balance for standard tablet devices */
+        padding: 20px 6% 60px 6%;
+        gap: 30px;
+    }
+    .menu-page-header h1 {
+        font-size: 44px;
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-grid-container {
+        grid-template-columns: 1fr; /* Single column layout display context strictly on responsive handheld phones */
+        padding: 10px 8% 40px 8%;
+        gap: 25px;
+    }
+    .menu-page-header {
+        padding-top: 40px;
+    }
+    .menu-page-header h1 {
+        font-size: 36px;
+    }
+}
+
